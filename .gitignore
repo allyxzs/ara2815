@@ -1,0 +1,24 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Local notes and drafts (local-first: keep museum-internal notes out of git)
+*.local.md
+notes/
+drafts/
+
+# Logs and temporary files
+*.log
+tmp/
+.cache/
+
+# Node (tests only; no dependencies are required)
+node_modules/
+npm-debug.log*
